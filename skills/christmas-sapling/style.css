@@ -1,0 +1,120 @@
+:root {
+  color-scheme: light;
+  --ink: #333a2e;
+  --paper: #fbf6eb;
+  --line: #756f5f;
+  --olive: #64774b;
+  --water: #d9edf7;
+  font: 15px/1.45 system-ui, sans-serif;
+  color: var(--ink);
+  background: var(--paper);
+}
+
+* { box-sizing: border-box; }
+[hidden] { display: none !important; }
+body { margin: 0; }
+button { font: inherit; }
+
+.garden {
+  width: min(100%, 520px);
+  display: grid;
+  justify-items: center;
+  gap: 7px;
+  padding: 14px 18px 10px;
+  margin-inline: auto;
+}
+
+.garden-status { text-align: center; }
+h1 { margin: 0; font-size: 19px; letter-spacing: 0.08em; }
+.garden-status p, .message { margin: 2px 0 0; font-size: 12px; color: #5f6052; }
+.message { min-height: 1.45em; text-align: center; }
+
+.scene { position: relative; width: 100%; aspect-ratio: 480 / 304; }
+canvas, .branches { position: absolute; inset: 0; width: 100%; height: 100%; }
+.branches { pointer-events: none; }
+
+.controls, .tray { display: flex; justify-content: center; align-items: center; flex-wrap: wrap; gap: 7px; }
+.controls button, .tray button {
+  border: 1.5px solid var(--line);
+  border-radius: 9px;
+  min-height: 35px;
+  padding: 4px 12px;
+  background: #fffdf6;
+  color: var(--ink);
+  cursor: pointer;
+}
+.controls .water { min-width: 112px; background: var(--water); }
+.controls button:disabled { color: #525f62; cursor: default; }
+.controls button:hover:not(:disabled), .tray button:hover { border-color: var(--olive); background: #f2f3e1; }
+.tray { min-width: min(292px, 100%); max-height: 87px; overflow: auto; border: 1px solid #d6cdb8; border-radius: 9px; padding: 5px; }
+.tray .ornament { display: flex; align-items: center; gap: 3px; min-width: 36px; padding-inline: 6px; }
+.tray .ornament img { width: 25px; height: 24px; object-fit: contain; }
+.tray button[aria-pressed="true"] { border: 2px solid var(--olive); background: #eaf0d6; }
+
+.branch {
+  position: absolute;
+  transform: translate(-50%, -50%);
+  display: grid;
+  place-items: center;
+  width: 30px;
+  height: 30px;
+  padding: 0;
+  border-radius: 50%;
+  border: 1.5px dashed var(--ink);
+  background: #fffdf3e8;
+  cursor: pointer;
+  pointer-events: auto;
+  line-height: 1;
+}
+.branch.occupied { border-color: transparent; background: transparent; }
+.branch:not(.occupied):hover { border: 2px solid var(--olive); background: #fcf7d8; }
+.branch.occupied:hover, .branch[aria-pressed="true"], .branch:focus-visible, button:focus-visible { outline: 2px solid #39667c; outline-offset: 2px; }
+.branch.light-string { width: 64px; height: 20px; border-radius: 10px; }
+
+@media (max-width: 360px) {
+  .garden { padding-inline: 9px; }
+  .branch { width: 24px; height: 24px; }
+}
+
+:root.native-sapling { background: transparent; }
+.native-sapling .garden { position: relative; padding-top: 16px; }
+.native-sapling .garden-status, .native-sapling .controls, .native-sapling .tray,
+.native-sapling .message:not(:empty), #close-garden, #mini-water {
+  background: #fff8e8eb;
+  border: 1px solid #8a806b88;
+  border-radius: 15px;
+  box-shadow: 0 3px 12px #18201030;
+}
+.native-sapling .garden-status { padding: 6px 17px; }
+.native-sapling .controls { padding: 5px; }
+.native-sapling .message:not(:empty) { padding: 2px 8px; }
+.native-sapling .scene { width: min(97%, 446px); }
+#close-garden {
+  position: absolute;
+  top: 16px;
+  right: 20px;
+  width: 32px;
+  height: 32px;
+  color: var(--ink);
+  font-size: 21px;
+  cursor: pointer;
+}
+#desktop-tree {
+  appearance: none;
+  position: absolute;
+  inset: 0;
+  cursor: pointer;
+  background: transparent;
+  border: 0;
+  padding: 0;
+}
+#desktop-tree:focus-visible { outline-offset: -4px; border-radius: 20px; }
+#mini-water {
+  position: absolute;
+  top: 23px;
+  right: 2px;
+  padding: 1px 5px;
+  font-size: 11px;
+  white-space: nowrap;
+  color: #31495a;
+}

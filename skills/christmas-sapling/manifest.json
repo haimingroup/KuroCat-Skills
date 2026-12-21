@@ -1,0 +1,29 @@
+{
+  "schemaVersion": 1,
+  "apiVersion": 1,
+  "id": "christmas-sapling",
+  "code": "KCS-CHRISTMAS-SAPLING",
+  "name": {
+    "zh-CN": "猫旁的小树",
+    "en-US": "Christmas Sapling"
+  },
+  "tagline": {
+    "zh-CN": "打字攒水，把小树苗养成圣诞树",
+    "en-US": "Type to collect water and grow your own Christmas tree"
+  },
+  "version": "0.1.0",
+  "minClientVersion": "5.2.7",
+  "permissions": [
+    "activity.daily_stats",
+    "storage.local"
+  ],
+  "privacyNote": "仅使用 KuroCat 的每日敲键总数来计算水量。树的进度和装饰位置仅保存在本机。",
+  "window": {
+    "mode": "panel",
+    "width": 540,
+    "height": 500,
+    "companion": true,
+    "resizable": false
+  },
+  "author": "haimingroup"
+}

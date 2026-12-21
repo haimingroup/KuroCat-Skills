@@ -1465,6 +1465,40 @@
     },
     {
       "schemaVersion": 1,
+      "apiVersion": 1,
+      "id": "christmas-sapling",
+      "code": "KCS-CHRISTMAS-SAPLING",
+      "name": {
+        "zh-CN": "猫旁的小树",
+        "en-US": "Christmas Sapling"
+      },
+      "tagline": {
+        "zh-CN": "打字攒水，把小树苗养成圣诞树",
+        "en-US": "Type to collect water and grow your own Christmas tree"
+      },
+      "version": "0.1.0",
+      "minClientVersion": "5.2.7",
+      "permissions": [
+        "activity.daily_stats",
+        "storage.local"
+      ],
+      "privacyNote": "仅使用 KuroCat 的每日敲键总数来计算水量。树的进度和装饰位置仅保存在本机。",
+      "window": {
+        "mode": "panel",
+        "width": 540,
+        "height": 500,
+        "companion": true,
+        "resizable": false
+      },
+      "author": "haimingroup",
+      "sourcePath": "skills/christmas-sapling",
+      "packFile": "packs/christmas-sapling@0.1.0.kcskill.json",
+      "packSha256": "b6a4bcfc211bc97930ab822b444c1e66d1670fe45a343c2058101a212ad952af",
+      "packBytes": 615727,
+      "iconSvg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 64 64\">\n  <path d=\"M32 5 18 24h7L13 38h38L39 24h7Z\" fill=\"#8d9e63\" stroke=\"#405137\" stroke-width=\"3\" stroke-linejoin=\"round\"/>\n  <path d=\"M32 37v10\" stroke=\"#775437\" stroke-width=\"5\"/>\n  <path d=\"M17 45h30l-4 13H21Z\" fill=\"#e3ba8f\" stroke=\"#775437\" stroke-width=\"3\" stroke-linejoin=\"round\"/>\n  <circle cx=\"26\" cy=\"31\" r=\"3\" fill=\"#f19c88\"/>\n</svg>"
+    },
+    {
+      "schemaVersion": 1,
       "id": "clock-out-ritual",
       "code": "KCS-CLOCK-OUT",
       "version": "1.0.1",

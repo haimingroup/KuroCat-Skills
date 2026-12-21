@@ -1,0 +1,33 @@
+<!doctype html>
+<html lang="zh-CN">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <link rel="stylesheet" href="./style.css">
+  </head>
+  <body>
+    <button id="desktop-tree" type="button" aria-label="打开猫旁的小树" hidden>
+      <canvas id="mini-tree" width="212" height="252" aria-hidden="true"></canvas>
+      <span id="mini-water" hidden></span>
+    </button>
+    <main class="garden">
+      <header class="garden-status">
+        <h1 id="stage">小树苗</h1>
+        <p id="growth"></p>
+      </header>
+      <button id="close-garden" type="button" aria-label="关闭小树面板" hidden>×</button>
+      <div class="scene">
+        <canvas id="tree" width="960" height="608" aria-hidden="true"></canvas>
+        <div id="branches" class="branches" aria-label="树上的装饰"></div>
+      </div>
+      <div class="controls">
+        <button id="water" class="water" type="button" disabled>浇水</button>
+        <button id="box" type="button" aria-expanded="false" aria-controls="tray">装饰盒</button>
+      </div>
+      <section id="tray" class="tray" aria-label="装饰盒" hidden></section>
+      <p id="message" class="message" role="status" aria-live="polite"></p>
+    </main>
+    <script src="./sprites.js"></script>
+    <script src="./skill.js"></script>
+  </body>
+</html>
