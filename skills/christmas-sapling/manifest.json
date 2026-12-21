@@ -25,5 +25,15 @@
     "companion": true,
     "resizable": false
   },
-  "author": "haimingroup"
+  "author": "haimingroup",
+  "license": "MIT",
+  "official": false,
+  "category": "fun",
+  "platforms": [
+    "windows",
+    "macos",
+    "linux"
+  ],
+  "offlineOnly": true,
+  "sourceUrl": "https://github.com/qianyiai/KuroCat-Skills/tree/main/skills/christmas-sapling"
 }

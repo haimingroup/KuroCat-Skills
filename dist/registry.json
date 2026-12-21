@@ -1491,10 +1491,20 @@
         "resizable": false
       },
       "author": "haimingroup",
+      "license": "MIT",
+      "official": false,
+      "category": "fun",
+      "platforms": [
+        "windows",
+        "macos",
+        "linux"
+      ],
+      "offlineOnly": true,
+      "sourceUrl": "https://github.com/qianyiai/KuroCat-Skills/tree/main/skills/christmas-sapling",
       "sourcePath": "skills/christmas-sapling",
       "packFile": "packs/christmas-sapling@0.1.0.kcskill.json",
-      "packSha256": "b6a4bcfc211bc97930ab822b444c1e66d1670fe45a343c2058101a212ad952af",
-      "packBytes": 615727,
+      "packSha256": "ab8af6f1325be7b53ccd5064fc4fb527521d2261f3f9c49488a549d23b5c4379",
+      "packBytes": 615990,
       "iconSvg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 64 64\">\n  <path d=\"M32 5 18 24h7L13 38h38L39 24h7Z\" fill=\"#8d9e63\" stroke=\"#405137\" stroke-width=\"3\" stroke-linejoin=\"round\"/>\n  <path d=\"M32 37v10\" stroke=\"#775437\" stroke-width=\"5\"/>\n  <path d=\"M17 45h30l-4 13H21Z\" fill=\"#e3ba8f\" stroke=\"#775437\" stroke-width=\"3\" stroke-linejoin=\"round\"/>\n  <circle cx=\"26\" cy=\"31\" r=\"3\" fill=\"#f19c88\"/>\n</svg>"
     },
     {
